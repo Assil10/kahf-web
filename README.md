@@ -35,9 +35,7 @@ An immersive, scroll-driven cinematic web experience built with React, Vite, Tai
 
 | Newsletter & Foyer CTA | Mobile Experience |
 | :---: | :---: |
-| ![Newsletter](docs/media/07-newsletter.jpg) | ![Mobile](09-mobile-insights.jpg) |
-| *Custom interactive forms* | *Responsive touch layouts* |
-
+| ![Newsletter](docs/media/07-newsletter.jpg) |
 ---
 
 ## 🛠️ Tech Stack
